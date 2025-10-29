@@ -1,0 +1,115 @@
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        height: 100vh;
+        background-color: #121826;
+        background-image: url("./resources/Background_image@3x.png");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: cover;
+      }
+
+      section{
+        max-width: 768px;
+        margin: 0rem auto;
+      }
+
+      .main-heading-container{
+        text-align: center;
+        margin: 1.2rem;
+      }
+
+      .main-title{
+          font-family: "Outfit", sans-serif;
+          font-optical-sizing: auto;
+          font-weight: 600;
+          font-style: normal;
+          font-size: 2.5rem;
+          color: #E5E7EB;
+          margin: 1rem 0rem;
+        } 
+        .main-sub-title{
+            font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 400;
+            font-style: normal;
+            color: #9DA3AE;
+            font-size: 1rem;
+        }
+
+        .cards-container{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .card-container{
+            background-color: #212936;
+            margin: 0rem auto;
+            padding: 1rem;
+            border-radius: 15px;
+            max-width: 300px;
+            color: #E5E7EB;
+            font-family: "Outfit", sans-serif;
+            font-optical-sizing: auto;
+            font-style: normal;
+        }
+
+        .card-header{
+            margin-bottom: 1rem;
+        }
+
+        .card-icon{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 50px;
+            height: 50px;
+            background-color: #FCEED8;
+            border-radius: 100%;
+            font-size: 23px;
+            margin-bottom: 1rem;
+        }
+
+        .card-title{
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+        .card-description{
+            color: #9DA3AE;
+            font-size: 1rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+
+        }
+
+        .card-image{
+            border-radius: 8px;
+        }
+
+        .author-info {
+            font-size: 14px;
+            text-align: center;
+            margin-top: 16px;
+            color: rgb(55, 65, 81);
+        }
+
+        .author-info a {
+            text-decoration: none;
+        }
+
+        @media screen and (min-width: 769px){
+            section{
+                max-width: 90%;
+            }
+
+            .main-heading-container{
+                max-width: 500px;
+                margin: 2rem auto;
+            }
+        }
